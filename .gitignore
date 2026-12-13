@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+outputs/
+reports/
+datasets/synthetic/*.jsonl
+datasets/private/
+secrets/
+*.pem
+*.p12
+*.pfx

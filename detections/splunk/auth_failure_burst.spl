@@ -1,0 +1,5 @@
+| tstats count as failure_count from datamodel=Authentication.Authentication where Authentication.action="failure" by _time span=5m Authentication.src
+| rename Authentication.src as src
+| where failure_count>=5
+| eval detection_name="Synthetic Authentication Failure Burst"
+| table _time src failure_count detection_name
